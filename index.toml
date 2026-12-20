@@ -54,7 +54,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "50a78222c1c290abcd27961f54306dce44e106da27aaeba0a640d8456c7e8939"
+hash = "d5bb63b12095756fe3f5ca2015991ce30073aca8896b238cd0b8bebdb8acdb5f"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -310,7 +310,7 @@ hash = "4067e50c6833df6619e511f2bc09630f16fa22e61cf250a8abbf3354afbe14f0"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "6f7fefa40ddd15c4e55bf084175eaf8f2a8529e9a7ff30fb1a10459c0dc6b770"
+hash = "0846f34d833512f3f162a22b3d34a06e30ad75b4430dab2349c57c5e8be96e59"
 
 [[files]]
 file = "config/fallingleaves.json"
@@ -366,7 +366,7 @@ hash = "b84a01b042d6c6701884155b7bcc054f8ceb4d37acea124599e6b571f8936389"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "b9538c6449df006c9cb64c000101186bb3ad745d265a531e2891d05928299590"
+hash = "a2221e36c9456af5d38f5a0aac88be448f88838ca11a3ba0839def488342d974"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -402,7 +402,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "142c4640a5a20257dd1331e40519a9d6aa615d43dd43251853612c768d347d13"
+hash = "048700be09b836cb35c109a019b46e1e61fdbc12fe746d2e033e881fc8815558"
 
 [[files]]
 file = "config/ixeris.toml"
@@ -1022,7 +1022,7 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "4d0929022662e569a276ef35c1ce2847ae38f251d2592f098e830b52524a2ea6"
+hash = "11b4ee28cc42e8e72c05665b5b8212c936c6a75c856dc0836609b4e247cf4abd"
 
 [[files]]
 file = "mods/accessories-neoforge-1-1-0-beta-54-1-21-1.pw.toml"
@@ -1773,6 +1773,10 @@ metafile = true
 file = "mods/voxy-seedgen-0-3-1-1-21-1-neoforge.pw.toml"
 hash = "d9771362253f3a457bd0bd44419c550fa7daa58b4a3b41f1949583c69b5347a1"
 metafile = true
+
+[[files]]
+file = "mods/voxypanel-1.0.0.jar"
+hash = "7f1693be4e72d07e86bf49326682cf42547109ff23517c68ab09afaf248e7fa9"
 
 [[files]]
 file = "mods/waystones-neoforge-1-21-1-21-1-32.pw.toml"
