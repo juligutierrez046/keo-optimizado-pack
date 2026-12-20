@@ -1,8 +1,8 @@
-minecraft:records/chirp
-minecraft:music/game/living_mice
-minecraft:music/game/shores
-minecraft:music/game/infinite_amethyst
-minecraft:music/game/creative/aria_math
-minecraft:music/game/water/axolotl
-minecraft:records/cat
-minecraft:records/wait
+minecraft:music/game/ancestry
+minecraft:music/game/subwoofer_lullaby
+minecraft:music/game/floating_dream
+minecraft:music/game/oxygene
+minecraft:music/game/nether/crimson_forest/chrysopoeia
+minecraft:music/menu/mutation
+minecraft:music/game/wending
+minecraft:music/game/a_familiar_room

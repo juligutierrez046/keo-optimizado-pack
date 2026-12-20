@@ -54,7 +54,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "18dc18c8dec9beb3dd19a1f834ea48f6956769e331413b8d095fe2af959101e6"
+hash = "da12ca0fb85f25523aa6466ff5b53e706880451279af23c99ace9be287360624"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -450,7 +450,7 @@ hash = "4067e50c6833df6619e511f2bc09630f16fa22e61cf250a8abbf3354afbe14f0"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "82c9c98298f801b7f7cf003390183640e28a7a0abf96073a19ba7c805e1fef96"
+hash = "4a28cf8458a62ac112129a73d30147e2112930e5388370fcfd3ea107ad657236"
 
 [[files]]
 file = "config/fallingleaves.json"
@@ -510,7 +510,7 @@ hash = "b84a01b042d6c6701884155b7bcc054f8ceb4d37acea124599e6b571f8936389"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "fd15317187bccc243af4ca925121b465b5bac64e6ffbe10928a0542fdfdac12c"
+hash = "8e999119c5df1300ac72abb2ad569b6705d7b40d5283139cb134adb83831a78f"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -594,7 +594,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "6bfd98f6c7188c7a818fa72380e929ac236dc3a50ce12d624c4e24d674650bee"
+hash = "98579acfdbb303fdf443dec45873ae51086c62690733b7f0b8ece70b5aaad358"
 
 [[files]]
 file = "config/ixeris.toml"
@@ -666,7 +666,7 @@ hash = "775a7cc150ccca86a342d46a4235b8f026cf8a7c6db87bf5065b1d6f1d911d58"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "3e5724373a2f678535d1e4f5d051b8f569e60a346c7be2fed54bf0d3bf83b0b0"
+hash = "85906970333ce09c65f8c6a7cb5a7ac155f9c5cc5125ca14d38d2868519e47ae"
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
@@ -690,7 +690,7 @@ hash = "64eadca7fa07c15de7fd549c4cc4782bf8678d8a49d1626b0805e337d604ccb7"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
-hash = "bab9430e419678527e2bf5bf072cc9931a11894c5e8ba6ee245d6d0f9361e2f6"
+hash = "779b1744546a43a1aaedc8cdce7de4f6d8695c887c9132dccd9855fb0981fe19"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -706,15 +706,47 @@ hash = "e96a3a3dc566e12a7c8477e68b4fae2848f26d24d58179e489b4b934cca96d22"
 
 [[files]]
 file = "config/ji-afk-cinematic/music-history.txt"
-hash = "39da2aa8a10cbcc6d12b20d56d3d14f43aa40907432b5437f0158dc15106f531"
+hash = "120bf267e7d8748e01e99787b7854bf16674d399c5e3b6637b2486f8c050928d"
 
 [[files]]
 file = "config/ji-afk-cinematic/music-schedule-v1.txt"
-hash = "b4c5c61b4829014c85a4ac5bacbc462dd04fff9434eb4a5e6cef3e0c8b76e450"
+hash = "eb5d43c11d497cfb561515fbc5c03cc40a847840eaf6e2d7834fe33e86abdca5"
 
 [[files]]
 file = "config/ji-afk-cinematic/music-sounds.txt"
-hash = "39da2aa8a10cbcc6d12b20d56d3d14f43aa40907432b5437f0158dc15106f531"
+hash = "120bf267e7d8748e01e99787b7854bf16674d399c5e3b6637b2486f8c050928d"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/0598a230d157223f13e36ace808aaefc0f2075de1fbf4adc052817d960489e03.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/06c7c42db87ae304f17b5dd15da6966f4cbd444dafeaea65d09a4b18d5b6ee95.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/158301332438ccf6ccda1277a7cb82a30718943efeb54b3a084189eb105b23c7.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/17412ee4e7ad5b74d6918fcc98d27e34f5f0b5028ff87ee80d667679c77c5761.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/1efd979ea52f00bd4bcf14096dcabe1b1371a1a7c76c71cb96215c2d87b56598.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/23b659f8ab5124fc6ad164d26cc52afb0a2904d0c6f62eb4db32eca81107751e.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/2501e7ee3da80458630f3d2c3c54e0c639c9a0a20dd3ff51c19f19f157aecaee.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/35e1e1bd01101bf577fa86b0d6614c0b5406a0ba75ee3179ab757edec0d35b8f.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
 file = "config/ji-afk-cinematic/seen-worlds/48cb488e1901fef66accf7f83c0ef43bee019290a20e621b3a7ab4be55c85dc7.seen"
@@ -730,6 +762,14 @@ hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
 file = "config/ji-afk-cinematic/seen-worlds/562c35f1ebb523487290b3aa80bf6d7f3dd463c81a2b524c3417e328886e4c8c.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/5b990bc47f45c280c3695abf5b0739aa1d115774f5642174771c1ba58c7cd495.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/67253d91c80bbdc0ac0a873e07ec99d8357ed52eb6613f1b05a4fd081698c8db.seen"
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
@@ -749,11 +789,31 @@ file = "config/ji-afk-cinematic/seen-worlds/804e43927d4534f8cc14c60c4e0d36220712
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
+file = "config/ji-afk-cinematic/seen-worlds/80b4528f377db135a28db3797d9f56b4223c088f4fcb6076bc14f6c583d9e635.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
 file = "config/ji-afk-cinematic/seen-worlds/81b244b408447dd18034e39fa037d4fc959f49df28781068b5843ff1dd114a07.seen"
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
+file = "config/ji-afk-cinematic/seen-worlds/85c5db9294ef1727e5c6e09e2f3b2e6a76a658616a975ca2d96f73b186b76931.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/8e3525420b05790adddb36518857dfd07ad9c157d270d354744e9d93dcd0b1da.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/9af347e0332bf97fa0b68669f6e2b7aa89796617534302bbd253633f18d67113.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
 file = "config/ji-afk-cinematic/seen-worlds/9cafece2a7cc4690a5b30df3e557951ffb0be43f82532b50fc5cc97470397992.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/9daf933c0e8c2a9eeb588b74ecb7ac6ec3e91c22706f7fdb2f935048fab13a0a.seen"
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
@@ -762,6 +822,14 @@ hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
 file = "config/ji-afk-cinematic/seen-worlds/a5fd2dfdaaece0a5f6e9e6322d3b42d7829176ccf755366fdfd1568ad5773bb5.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/ad774bb39f9a926551ede295cfc91deb37718163383692396ae31e0c53249730.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/b01bbebd6aaa9ab001e56e76ce050c16d5a6985897132bfbc0bd2b9d0193a6b4.seen"
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
@@ -777,11 +845,31 @@ file = "config/ji-afk-cinematic/seen-worlds/c2ecead521d7c11389123a4c48417ab63c9e
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
+file = "config/ji-afk-cinematic/seen-worlds/d002951c5f8c266d68061043ce8f5ad796c51db851c7daeaca5b9a9c973b8e75.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/d20e18d8d4a4fdaac2e4d2f9481a7ea2d17f54da4579ec631394236dea400e08.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/e11c3b7babf30ad89cbe1657701a97d6a6b2f650ac2ef2156e7bfdfeb8a67a37.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/e1ac30188dfa4c55a68cb07de2f5d2a07c9663fd2876cfe675382657c3d4acca.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
 file = "config/ji-afk-cinematic/seen-worlds/eae801c55e7a570fc8d8578ed248415a5c978e4a1ee15655e4013d2330f60abc.seen"
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
 file = "config/ji-afk-cinematic/seen-worlds/f5ebd0931bc0e62f1e1fd911a010ed2c0c5e5f7e1f919c9e4de63d8308680476.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/f8f786ea1e207dd04f9820afc404f4f429b2f3d9a8ca8b4fc0ec72f73e520bf2.seen"
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
@@ -1030,7 +1118,7 @@ hash = "671ee75b5333f98d3a9b92fcfcc79c7df7a6b4c0e5cda025a7b449ab79562b2b"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "8d725920e44b683232269140075229f6e50ef28a78ec2c234c798b02ba3780e0"
+hash = "53d537728cc3496486bf9284683c71cdab6064762a0b1f603f39774de94bfb72"
 
 [[files]]
 file = "config/rustling_leaves-client.toml"
@@ -1454,7 +1542,7 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "9fe5950c1ad666ee3098ea3d9ecb1790e8b1eb4a708269c4136efd44ea88aef4"
+hash = "03d5cbe7e117ede6bea8a72c65196ff71a8fef203fc983d96f8c8bd702150e14"
 
 [[files]]
 file = "mods/accessories-neoforge-1-1-0-beta-54-1-21-1.pw.toml"
@@ -2332,6 +2420,11 @@ hash = "047df04d3dcc0e8b98481f9d9efda609b37fbbab11e80bba9d89d5dee655d92e"
 metafile = true
 
 [[files]]
+file = "mods/subtleeffects-neoforge-1-21-1-1-15-3.pw.toml"
+hash = "7d8aa9cd3584438b697c427b24c797c18718b6540d66333d10d2b68a5646802f"
+metafile = true
+
+[[files]]
 file = "mods/t-and-t-fabric-neoforge-1-13-11.pw.toml"
 hash = "a1782b172bcb7a5215bce93a7c74037adc840926f26be6b8a450a95f1ba2e2fd"
 metafile = true
@@ -2492,7 +2585,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "3bf4c4a42cfc81e2bf73b05fe41b0615c30fac78150b28cdf77a1f74e30e5cb9"
+hash = "8a8e5d0a7826cfc5a97c2c369411ed983ff02791be576b240f89e4e8fe9c9c68"
 preserve = true
 
 [[files]]

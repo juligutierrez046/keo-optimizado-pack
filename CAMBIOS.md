@@ -24,6 +24,14 @@ Archivo: shaderpacks/Eclipse-Shader-Unstable.zip.txt
 - **CutMark: espada y pala 3D**, adaptadas a 1.21.1 a partir del pack original (revisado: solo modelos/texturas; el .lua es de Hold My Items y no se usa). Las piezas con giros no permitidos en 1.21.1 se giran con el sistema de NeoForge para que queden idénticas.
 - **Fresh Skeleton Physics 1.2.0** (versión de 1.21.2–1.21.8 adaptada a 1.21.1) con las texturas de esqueleto de Faithful 32x, para que no choque con las de Mobs Refreshed. El Wither sigue siendo el de Boss Refreshed.
 
+### Subtle Effects de vuelta
+- Reinstalado (1.15.3). Probado con F5 de pie y montado: ya no se cierra (el choque era con algo que ya salió, probablemente Punchy refined, Fast Sounds o Enchanted Timber).
+
+### Pruebas de rendimiento (Eclipse High, mediodía despejado, base ~70 FPS)
+Sube al apagar: Eclipse +77 · KJ Foliage + Rustling juntos +46 (KJ solo ~+17, Rustling solo ~+15) · Fresh Animations (EMF/ETF) ~+21 · Let it snow/Atmospherics/FWA/Living Wind juntos ~+20 · texturas 3D ~+14 · Voxy ~+13 · mods de cámara ~+12 · Essential ~+9.
+Sin efecto medible: Subtle Effects, Sound Physics, Presence Footsteps, Continuity/CIT.
+No se quitó nada.
+
 ### NO publicados en el GitHub
 Move Those Hands, CutMark y Fresh Skeleton Physics (adaptado) son obra ajena sin permiso para redistribuir: no se suben al GitHub público. Están en la carpeta del Escritorio "Texturas para tu novia" para pasárselos a mano (van en su carpeta resourcepacks).
 Lista en keo-pack-tools/no_subir.txt.
