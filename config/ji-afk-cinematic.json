@@ -1,7 +1,7 @@
 {
   "configVersion": 15,
   "shotDurationSeconds": 10,
-  "afkThresholdSeconds": 30,
+  "afkThresholdSeconds": 101,
   "maxCycles": 3,
   "cameraSpeed": 0.5,
   "focusLevel": 1,

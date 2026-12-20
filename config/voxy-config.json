@@ -3,7 +3,7 @@
   "enable_rendering": true,
   "ingest_enabled": true,
   "use_server_lod": true,
-  "section_render_distance": 24,
+  "section_render_distance": 16,
   "simulated_contraption_render_distance_percent": 50,
   "service_threads": 4,
   "sub_division_size": 64.0,

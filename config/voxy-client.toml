@@ -10,7 +10,7 @@ useServerLod = true
 #Example: 16 = 512 chunks render distance
 # Default: 16
 # Range: 2 ~ 64
-sectionRenderDistance = 24
+sectionRenderDistance = 16
 #Sable/Create Aeronautics simulated contraption render distance as a percent of Voxy LOD distance
 #0 = vanilla distance, 100 = full Voxy LOD distance
 # Default: 50

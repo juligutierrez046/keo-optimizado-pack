@@ -1,4 +1,10 @@
 {
-  "allowMovement": {},
-  "hideBackground": {}
+  "allowMovement": {
+    "dev.diorama.MapScreen": true,
+    "com.pockyl.diegesis.impl.client.focus.FocusScreen": true,
+    "io.wispforest.accessories.client.gui.AccessoriesScreen": true
+  },
+  "hideBackground": {
+    "dev.diorama.waypoint.WaypointEditScreen": true
+  }
 }
