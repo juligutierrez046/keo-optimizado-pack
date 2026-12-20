@@ -1,0 +1,8 @@
+name = "mineboard-neoforge-1.21.1-0.1.0-beta.1.jar"
+filename = "mineboard-neoforge-1.21.1-0.1.0-beta.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8985/702/mineboard-neoforge-1.21.1-0.1.0-beta.1.jar"
+hash-format = "sha512"
+hash = "b07960b35f3565f1e378ff81347eed0d6eb22003745b20ce06bfec44179b35b49d304ae66d99b228208ee6cd941b439b0913ab2e2154e46aaabf03d6b6ea5bcd"

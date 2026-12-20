@@ -1,0 +1,8 @@
+name = "structureessentials-1.21.1-5.0.jar"
+filename = "structureessentials-1.21.1-5.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7962/596/structureessentials-1.21.1-5.0.jar"
+hash-format = "sha512"
+hash = "eed7ab74a9d3fe847583797d18154062f904d818d80e858c2cb3063d745bbdadb6d1d1e651dc5922b1a0da0d2a86b83daa54d0e8cf82abdc5d76a0e7efba585d"

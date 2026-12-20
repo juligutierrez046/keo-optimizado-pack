@@ -1,0 +1,8 @@
+name = "LivingWind-NeoForge-1.21.1-v1.4.2.jar"
+filename = "LivingWind-NeoForge-1.21.1-v1.4.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9974/590/LivingWind-NeoForge-1.21.1-v1.4.2.jar"
+hash-format = "sha512"
+hash = "7ce26012e236a2c8c8f7ffef51b5b24b613a353590fdbbc8c9ec8f266164dd3f03e78fed1c271539641fd9a39befc3b9880d148218f846b628cbe537b4fa11e0"

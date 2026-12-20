@@ -1,0 +1,8 @@
+name = "alltheleaks-1.1.8+1.21.1-neoforge.jar"
+filename = "alltheleaks-1.1.8+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7955/700/alltheleaks-1.1.8%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "f2be4b0da6273678ba2c693f1d3935d25756154196ffd25be93d6b0884cf8e6bdfb3b3b837ae300e020e5d7e545e305646e985a07173cbde430c694bcafeb614"

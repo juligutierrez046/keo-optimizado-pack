@@ -1,0 +1,8 @@
+name = "snappy_blocks-0.0.96-1.21.1-neoforge.jar"
+filename = "snappy_blocks-0.0.96-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10413/144/snappy_blocks-0.0.96-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "c149652f5cc40531a3bca9652692eac2e015d2b4b5f6eaed0c9be6c8f912a162c89677a5ff0bdae413bc50e7439d140b965930863e94b0384f7d933651c1cfb9"

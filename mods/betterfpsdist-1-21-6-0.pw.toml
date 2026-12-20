@@ -1,0 +1,8 @@
+name = "betterfpsdist-1.21-6.0.jar"
+filename = "betterfpsdist-1.21-6.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5723/250/betterfpsdist-1.21-6.0.jar"
+hash-format = "sha512"
+hash = "71a965e6e1e1f5e38f3f69c762118fd6e0fd07b8f5c44f5ab077539fb2a4a5ce655fb189cb3f1de4b848d51f8e90de92ec35642abb7e9ad117c79c9c42269304"

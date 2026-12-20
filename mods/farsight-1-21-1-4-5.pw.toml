@@ -1,0 +1,8 @@
+name = "farsight-1.21.1-4.5.jar"
+filename = "farsight-1.21.1-4.5.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7016/590/farsight-1.21.1-4.5.jar"
+hash-format = "sha512"
+hash = "5f2a9bb2c5ee9cde0f65373d193bcad9aecb9ba24ae9b981a16428253ff5cf8c21838782ce2ed3c47c1fe22ad35935e0fb41be07dd07de92ef2546a55ea9a808"

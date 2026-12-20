@@ -1,0 +1,8 @@
+name = "Skylec v4.zip"
+filename = "Skylec v4.zip"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5361/994/skylec.zip"
+hash-format = "sha512"
+hash = "f21d71c6b6ca24f0b590421e733a2ff4317ae46af11072633db42af062e5b98116f9b5dd99a94f6b8637e022180f5f2ae5fe5c32dee026b972361cd572dba38d"

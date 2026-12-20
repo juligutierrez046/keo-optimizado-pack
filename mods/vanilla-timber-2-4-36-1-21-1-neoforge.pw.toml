@@ -1,0 +1,8 @@
+name = "vanilla_timber-2.4.36-1.21.1-neoforge.jar"
+filename = "vanilla_timber-2.4.36-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10109/392/vanilla_timber-2.4.36-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "1f5a0a66103e1047f9a4dfa2cf8558c521ca2c77b3623480c53c8340ed9f93fdfc5f582385a4f038c5cc4bdd9bca52c6369132bb10daa449a7d4c5be8f6cbe4f"

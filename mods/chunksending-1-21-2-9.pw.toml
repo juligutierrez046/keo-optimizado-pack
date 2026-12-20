@@ -1,0 +1,8 @@
+name = "chunksending-1.21-2.9.jar"
+filename = "chunksending-1.21-2.9.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7926/632/chunksending-1.21-2.9.jar"
+hash-format = "sha512"
+hash = "ae9c8b3a9a6680d71a7267b0b0eedbb7e6fef4d1a89612daefb77581072d1fe3e7b1c0309fc28271ae622bb36c23a0c9ef544ffc8186b3bf159843236ec16149"
