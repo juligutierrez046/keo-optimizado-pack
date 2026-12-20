@@ -1,0 +1,12 @@
+name = "3D Sugar Cane.zip"
+filename = "3D Sugar Cane.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pT71mSWA/versions/sU6FmyoH/3D%20Sugar%20Cane.zip"
+hash-format = "sha512"
+hash = "bcedaa9917ab97bd5795bdef91eb5e3a42448397023d3d1b12e4cc3aedd134b3953a3e043266353ce21d784fa8f8bd6a5bf009d7397d6622b6f3cc643a7facd4"
+
+[update.modrinth]
+mod-id = "pT71mSWA"
+version = "sU6FmyoH"

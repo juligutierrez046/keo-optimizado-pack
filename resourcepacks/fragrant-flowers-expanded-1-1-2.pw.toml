@@ -1,0 +1,8 @@
+name = "Fragrant Flowers Expanded 1.1.2.zip"
+filename = "Fragrant Flowers Expanded 1.1.2.zip"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10142/849/Fragrant-Flowers-Expanded-1.1.2.zip"
+hash-format = "sha512"
+hash = "3addff812d0bc23be41f2771cfc399da2a9b82008af88e4ca2c6f448fac39341e658407e81660d581685e8100386b63d76941a48c3741c652740dbebcb0d4bdc"

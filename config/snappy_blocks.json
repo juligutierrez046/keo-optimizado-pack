@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "pop": true,
-  "popStyle": "pop",
+  "popStyle": "drop",
   "popSpeed": 100,
   "pulse": true,
   "pulseStyle": "pulse",

@@ -1,0 +1,8 @@
+name = "havingablast-0.2.18-1.21.1-neoforge.jar"
+filename = "havingablast-0.2.18-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10300/814/havingablast-0.2.18-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "34f95afcafce551c0fefff81fc96ca80758c04af8c116982797ec57ff18a839d1a7c7d3a458a4f007de0f41262c7f6018684ce03c2ea638209ad0f988669383c"
