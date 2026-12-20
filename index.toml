@@ -54,7 +54,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "f464a2ee0adf695eb8f4b5a1e566dce9d9f77497da39570d10653c2af4616a84"
+hash = "593de6c7a41062f887d32e8255a6b49e41762c27168c63ef46493084eb793b8a"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -302,7 +302,7 @@ hash = "4067e50c6833df6619e511f2bc09630f16fa22e61cf250a8abbf3354afbe14f0"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "526c88c8b4818957f4801aa227e563d2a6cdf06272c30b81901fc3bd8775d6d5"
+hash = "d136fc2da56650953bc124191e626817ceedd32cd5604782295ae77aaa15ba51"
 
 [[files]]
 file = "config/fallingleaves.json"
@@ -358,7 +358,7 @@ hash = "b84a01b042d6c6701884155b7bcc054f8ceb4d37acea124599e6b571f8936389"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "16a2f01fce7cd6633894664df17f16ae4dd9a1cb1dea8dd39fa080f41bac66db"
+hash = "15997848c35bd1a2c03c450c7d61e1f42aca3c84c1233bc29cfbe4b02df1e809"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -394,7 +394,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "311521b5bd0ae8274cf11bcc01f1a7e73bde2a33b09b8f93ddaec8c6fc945b51"
+hash = "53ef0e2295ba1bcc27ec0ff43947ffd4a4fd66ebef5d86c71377b74c85b74620"
 
 [[files]]
 file = "config/ixeris.toml"
@@ -1014,7 +1014,7 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "45651b87a64c83d90b64c6bd71856c3c5498c6059ecdd3d5fb3a6f47def9938c"
+hash = "3ce9e77a079ed596858ea85f777a5e23adb4133037109eda2b73eaf8281e345f"
 
 [[files]]
 file = "mods/accessories-neoforge-1-1-0-beta-54-1-21-1.pw.toml"
@@ -1807,7 +1807,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "fa862757c34152871e8ead79ecc1164a3af0663d05f008c66c2e6a6d84df92d1"
+hash = "4aaec807c06dc2077096a7305022cd160beb737cfa572c4693088267e8ab18ff"
 preserve = true
 
 [[files]]
@@ -1832,6 +1832,10 @@ hash = "02e9509a8172d57347bd40ea472aa88820423628eebd2355316ae43d1bea97a1"
 [[files]]
 file = "resourcepacks/Capybara Totem 3D.zip"
 hash = "bd4e1522c9ae0df70efa70eb8362d711b43457ea56c9e434476f724866ec977d"
+
+[[files]]
+file = "resourcepacks/Fresh Flowers and Plants 1.21.1.zip"
+hash = "5166c7f1aed374c9571739b8417fbbec2c03c0b86d6e291104297f671f8fbfce"
 
 [[files]]
 file = "resourcepacks/Whimscape Letras y Menu.zip"
