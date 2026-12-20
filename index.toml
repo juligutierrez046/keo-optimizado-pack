@@ -54,7 +54,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "d5bb63b12095756fe3f5ca2015991ce30073aca8896b238cd0b8bebdb8acdb5f"
+hash = "232973d4709faaf47dfce2f7027799c6508b9ac850bd4ecc555dda4deb37ac68"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -310,7 +310,7 @@ hash = "4067e50c6833df6619e511f2bc09630f16fa22e61cf250a8abbf3354afbe14f0"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "0846f34d833512f3f162a22b3d34a06e30ad75b4430dab2349c57c5e8be96e59"
+hash = "7da5086aa931a2f334cd75d40290251b399d69b9fc4405738dd4f3f01779780a"
 
 [[files]]
 file = "config/fallingleaves.json"
@@ -366,7 +366,7 @@ hash = "b84a01b042d6c6701884155b7bcc054f8ceb4d37acea124599e6b571f8936389"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "a2221e36c9456af5d38f5a0aac88be448f88838ca11a3ba0839def488342d974"
+hash = "95ef973ef982d2ffaa752bb3f1291c673190b10f424755ecf79a7cefcfe0e2fa"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -402,7 +402,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "048700be09b836cb35c109a019b46e1e61fdbc12fe746d2e033e881fc8815558"
+hash = "8494b0354f2e62d369c108a6dbd74c3ed97f0d72ef0f0b4976b74d9e77d8f8d1"
 
 [[files]]
 file = "config/ixeris.toml"
@@ -1022,7 +1022,7 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "11b4ee28cc42e8e72c05665b5b8212c936c6a75c856dc0836609b4e247cf4abd"
+hash = "e47175e4599d620843ca2665ebf90e633e14644b035f6b118328100e79f33c67"
 
 [[files]]
 file = "mods/accessories-neoforge-1-1-0-beta-54-1-21-1.pw.toml"
@@ -1825,7 +1825,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "4aaec807c06dc2077096a7305022cd160beb737cfa572c4693088267e8ab18ff"
+hash = "00e60364558973ea154d835b5ee00f8041be01d7cc6d7e9f3d4222179e96b5c9"
 preserve = true
 
 [[files]]
@@ -1892,6 +1892,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/better-leaves-9-5.pw.toml"
 hash = "d51beffc3b41f05600b8b9877045f8954c6961735ad3c457b45b6a2cffabdf02"
+metafile = true
+
+[[files]]
+file = "resourcepacks/cozy-beds-1-4.pw.toml"
+hash = "15e4474319b6c94f578b84f86be8cf3870089f1d36fccd8c0a6c8be20e99f972"
 metafile = true
 
 [[files]]
