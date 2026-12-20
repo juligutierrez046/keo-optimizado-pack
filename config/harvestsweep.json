@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "single": true,
+  "sweep": true,
+  "width": [
+    3,
+    3,
+    5,
+    5,
+    7,
+    3,
+    3
+  ],
+  "depth": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    1,
+    2
+  ],
+  "yRange": 1,
+  "cooldownTicks": 10,
+  "durabilityPerSweep": 1,
+  "fakePlayers": false,
+  "replantFromInventory": true,
+  "farmItems": true,
+  "sugarCane": true,
+  "cactus": false,
+  "bamboo": false,
+  "arcOrigin": "clicked",
+  "strikeStart": 0.4,
+  "strikeEnd": 0.7
+}

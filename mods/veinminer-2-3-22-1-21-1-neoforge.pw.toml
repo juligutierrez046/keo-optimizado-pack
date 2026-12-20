@@ -1,0 +1,8 @@
+name = "veinminer-2.3.22-1.21.1-neoforge.jar"
+filename = "veinminer-2.3.22-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10299/106/veinminer-2.3.22-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "ff977dd1e9a7ed0105cf4624ec2dcff633c94fa7cda63ea6622e8030bf266ed86aac7873ca4feb18c853b2f1439a5fd7cc2946519ac705b61dc80a1a919b2faa"

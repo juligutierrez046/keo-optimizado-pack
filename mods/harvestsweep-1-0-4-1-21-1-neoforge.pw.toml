@@ -1,0 +1,8 @@
+name = "harvestsweep-1.0.4-1.21.1-neoforge.jar"
+filename = "harvestsweep-1.0.4-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10300/153/harvestsweep-1.0.4-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "adfdba9c1b45a20d06c4b676c2fc54c1223156dc83c0cfcd51f3e4010dbf3d3ccddf615546c204914a39973fdf979d811679d6f99491e32cb38fd8b99761d0b5"

@@ -1,0 +1,8 @@
+name = "EnchantedTimber-1.0.2-mc1.21.1-forge.jar"
+filename = "EnchantedTimber-1.0.2-mc1.21.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9777/839/EnchantedTimber-1.0.2-mc1.21.1-forge.jar"
+hash-format = "sha512"
+hash = "cb3c3582eb3a456d23603747bcfad1851483378cd22fcc29a70d1a5711c75225be402c9342bf54f70f0dd0a36147146a83799d7c30d7c0498788be6bf342e291"

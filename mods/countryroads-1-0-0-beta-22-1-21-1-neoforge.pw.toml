@@ -1,0 +1,8 @@
+name = "countryroads-1.0.0-beta.22-1.21.1-neoforge.jar"
+filename = "countryroads-1.0.0-beta.22-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10417/573/countryroads-1.0.0-beta.22-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "6a867354fb441621d20e8523c9eca3261f2624d93d5c291c5b660b0ff4681aaa93ef327a8f748b2db94e5c7c63299b9a9150c852d69c70fce6f207e21631e1d7"

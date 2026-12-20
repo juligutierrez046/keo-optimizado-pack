@@ -1,0 +1,6 @@
+{
+  "harvestAnimation": "pop",
+  "popStrength": 100,
+  "popSound": true,
+  "firstPersonSweep": true
+}

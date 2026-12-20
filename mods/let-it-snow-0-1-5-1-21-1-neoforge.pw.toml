@@ -1,0 +1,8 @@
+name = "let_it_snow-0.1.5-1.21.1-neoforge.jar"
+filename = "let_it_snow-0.1.5-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10387/189/let_it_snow-0.1.5-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "ef51dd01382b8118b44310555e7dae538312ff3c07a62bffb0461c641ca6975e2aec1c85ace5b50579616898f2210ae2922fae8f5916ba409ac47700fb91ceb3"

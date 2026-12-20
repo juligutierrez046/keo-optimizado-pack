@@ -1,0 +1,8 @@
+name = "snappy_leaf_decay-0.2.0-1.21.1-neoforge.jar"
+filename = "snappy_leaf_decay-0.2.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9760/530/snappy_leaf_decay-0.2.0-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "f4e4e7b4bc6ec6d7929e19ab0ba0914d280a149daca16d216e851533d44d525283b440c374c81231ecaf3bc4c02cba8fae94b3d592ab3dbef1662ff965aef5a1"

@@ -1,0 +1,12 @@
+name = "smoothgui-neoforge-2.1.1+mc1.21.jar"
+filename = "smoothgui-neoforge-2.1.1+mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/j6yrZogB/versions/9ZU08Cfw/smoothgui-neoforge-2.1.1%2Bmc1.21.jar"
+hash-format = "sha512"
+hash = "6ad468bc14961d3f947101051dec01cbc10f2cf64d91647d0339ea26050b8eff89e58374340148c1ddede1ca7a2bd8e51009922ef43ce16814addb4a082c3874"
+
+[update.modrinth]
+mod-id = "j6yrZogB"
+version = "9ZU08Cfw"

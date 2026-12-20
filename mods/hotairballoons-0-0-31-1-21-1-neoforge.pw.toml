@@ -1,0 +1,8 @@
+name = "hotairballoons-0.0.31-1.21.1-neoforge.jar"
+filename = "hotairballoons-0.0.31-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9830/227/hotairballoons-0.0.31-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "b8b1a89758286e6342c5125afb10701e25fc9c020c9ad811ee012bc5a79e0eb4b2443ff0072ec9f858291b0efd0d82acb9f5b3998bfea6a84b4060f2630d1260"

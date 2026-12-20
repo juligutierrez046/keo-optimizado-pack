@@ -1,0 +1,8 @@
+name = "EnchantedVeinminer-1.0.2-mc1.21.1-forge.jar"
+filename = "EnchantedVeinminer-1.0.2-mc1.21.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9777/857/EnchantedVeinminer-1.0.2-mc1.21.1-forge.jar"
+hash-format = "sha512"
+hash = "a8d2325b23af39e25559891099f468b275f9e117dd756ac40e3e7a4c467dfe989ad819995bb3ea00b83232dd298787fba4708fc1cabf3ecb310976e7504910e0"
