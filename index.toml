@@ -54,7 +54,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "cd6a4aaefdf26afa3e328db768b43ebaae95bfefb1ac96c68fe012e5fbb4f73b"
+hash = "a9b61d332999ac77bb93021ccdaecc0271b31854edd03cb83e50660f9834c1c2"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -442,7 +442,7 @@ hash = "4067e50c6833df6619e511f2bc09630f16fa22e61cf250a8abbf3354afbe14f0"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "c60e4d9c485332a3f1537f880bc0d5b269852714a8d81d7e0c62d6acfd146300"
+hash = "442f8d0f67c6ec9e86999494897c8be7afe59aff5559755b566ff908417bcbb1"
 
 [[files]]
 file = "config/fallingleaves.json"
@@ -498,7 +498,7 @@ hash = "b84a01b042d6c6701884155b7bcc054f8ceb4d37acea124599e6b571f8936389"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "80c70303a276e13a9d7323d562d1e0c4980ed0fc351c45c9b85470d2f4b3687c"
+hash = "1bcfe27e69c6149835d25356cea6ad7d6c0f62b0f147db121122de04534a662d"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -546,7 +546,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "0045dd3caff961d322be2f846a0ed1e03aae0defad3840e687eb29f2aadc587b"
+hash = "2c609bc28247a739ca4e6a7d6c70de2fe25d5225b3e7cacb5388eadd402038e0"
 
 [[files]]
 file = "config/ixeris.toml"
@@ -846,7 +846,7 @@ hash = "ade1b4a28332a849a0b3dfe006db3d1ef22810301999316fd58a34b130968fb5"
 
 [[files]]
 file = "config/respackopts/_respackopts.conf"
-hash = "8e42c76481421e2b3f3c83481e3920319b78b69c6c987e02e4c52bc7ea4e1be4"
+hash = "20ec40bd848de64dbb03f20e5868608f23b33d0232170c64246b9d688b493747"
 
 [[files]]
 file = "config/ribbits-neoforge-1_21_1.toml"
@@ -1266,7 +1266,7 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "63a183889cabda55ea49ede73aa50dae4d3b9eaf476cf927b82da2749bd69df2"
+hash = "f2584a7cb22ba9aab8ab34b6808b5bbae97c42a587cf977fd05f718d2f14be8f"
 
 [[files]]
 file = "mods/accessories-neoforge-1-1-0-beta-54-1-21-1.pw.toml"
@@ -1511,11 +1511,6 @@ metafile = true
 [[files]]
 file = "mods/emf-compat-core-neoforge-1-21-1-2-4-0.pw.toml"
 hash = "c6e9c72b49a4eb164034c86123584ff7e5aba31f04bc7fb29c8058283c74742e"
-metafile = true
-
-[[files]]
-file = "mods/enchantedtimber-1-0-2-mc1-21-1-forge.pw.toml"
-hash = "b60210d26d6a99796083de76c60847d4acf12143ada4542462b6a18441bd3f68"
 metafile = true
 
 [[files]]
