@@ -1,0 +1,12 @@
+name = "ji-afk-cinematic-neoforge-1.21-1.21.1-2.4.0-beta.1.1.jar"
+filename = "ji-afk-cinematic-neoforge-1.21-1.21.1-2.4.0-beta.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NYveE6yC/versions/r16Oum5Z/ji-afk-cinematic-neoforge-1.21-1.21.1-2.4.0-beta.1.1.jar"
+hash-format = "sha512"
+hash = "2ce5bf469f5b5a824afb57e507bd41228e748642ef81b0a927da161f8e0ffa88cda8dc146ea36860b886f76b121fc44226cb5bdb4771c9589bed2de9d6de092d"
+
+[update.modrinth]
+mod-id = "NYveE6yC"
+version = "r16Oum5Z"

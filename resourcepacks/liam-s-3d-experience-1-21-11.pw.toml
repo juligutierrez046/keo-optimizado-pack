@@ -1,0 +1,12 @@
+name = "Liam's 3D Experience (1.21.11-).zip"
+filename = "Liam's 3D Experience (1.21.11-).zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hwVwglCf/versions/WyKk72od/Liam%27s%203D%20Experience%20%281.21.11-%29.zip"
+hash-format = "sha512"
+hash = "db7cf1db28affa0333b5927e8a6ae7e17a2b0c88ac092307cec9f9a74666d7c6dd38fa91e911bdb0c8d54951956397e41da48df940158a55d2605519c8dae318"
+
+[update.modrinth]
+mod-id = "hwVwglCf"
+version = "WyKk72od"

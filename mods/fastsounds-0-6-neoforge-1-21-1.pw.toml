@@ -1,0 +1,8 @@
+name = "fastsounds-0.6-neoforge-1.21.1.jar"
+filename = "fastsounds-0.6-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9918/46/fastsounds-0.6-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "02a37470c6985fa05e1d98f1f88cdf8482952c3474a86d6bbf73ccd48b63fb831c2e1f002ab4d06b318c55bf92353de76dd21b5fa52709acd98534d4def068fd"

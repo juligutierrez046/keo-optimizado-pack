@@ -1,0 +1,12 @@
+name = "FA+Details-v2.4.2.zip"
+filename = "FA+Details-v2.4.2.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lctgpCsu/versions/cbE6u1ch/FA%2BDetails-v2.4.2.zip"
+hash-format = "sha512"
+hash = "b6b1d255996bca4026358730dbec90e5076cb2459da0b31f680584d3c71187c8ff60f192b57c4e4edad1eef2e625177dabb7f033cb3790f73b7a82abe2f76445"
+
+[update.modrinth]
+mod-id = "lctgpCsu"
+version = "cbE6u1ch"

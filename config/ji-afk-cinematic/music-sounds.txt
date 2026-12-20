@@ -1,0 +1,2 @@
+minecraft:music/game/end/boss
+minecraft:music/game/water/dragon_fish

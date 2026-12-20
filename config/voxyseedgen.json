@@ -15,5 +15,5 @@
   "extendedDistance": false,
   "coarseLevels": 11,
   "fillRadius": 256,
-  "threads": 5
+  "threads": 2
 }
