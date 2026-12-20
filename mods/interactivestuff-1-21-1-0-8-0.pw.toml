@@ -1,0 +1,12 @@
+name = "interactivestuff-1.21.1-0.8.0.jar"
+filename = "interactivestuff-1.21.1-0.8.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KDfqMm8K/versions/BdxmvFoi/interactivestuff-1.21.1-0.8.0.jar"
+hash-format = "sha512"
+hash = "82c5d39e2184fa7c757b8cd2a5afeef4ff6a9bbf5dd8358656fe0230c193f52aadd6118b7780702d478c20b878ab12857686687546ae533657a448a5af3527a2"
+
+[update.modrinth]
+mod-id = "KDfqMm8K"
+version = "BdxmvFoi"

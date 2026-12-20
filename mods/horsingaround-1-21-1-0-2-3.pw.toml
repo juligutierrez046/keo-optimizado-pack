@@ -1,0 +1,12 @@
+name = "HorsingAround-1.21.1-0.2.3.jar"
+filename = "HorsingAround-1.21.1-0.2.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/H4U3YmG9/versions/KOuazgqA/HorsingAround-1.21.1-0.2.3.jar"
+hash-format = "sha512"
+hash = "cce112eda1e0c53814a8abb4a86dd4e7843c745039ee70fd1649de41434a6a9bba3b2ff17be985a41f90b56e74de3b08b3beba31d82b311bc451532b9adab138"
+
+[update.modrinth]
+mod-id = "H4U3YmG9"
+version = "KOuazgqA"

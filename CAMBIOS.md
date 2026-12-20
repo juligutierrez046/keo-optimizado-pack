@@ -1,5 +1,38 @@
 # Registro de cambios – Keo Optimizado
 
+## 20 de diciembre de 2026 (tercera ronda)
+
+### Eclipse (perfil High + ajustes que casi no se notan)
+Archivo: shaderpacks/Eclipse-Shader-Unstable.zip.txt
+- Neblina general 1.0 → 0.5 y bruma lejana 1.0 → 0.5 (menos fog, a pedido).
+- Neblina del borde de chunks: OFF (además tapaba el paisaje de Voxy).
+- Luz de colores dentro de la neblina: OFF.
+- Muestras de neblina volumétrica 8 → 6.
+- Sombra del terreno sobre las nubes: OFF.
+- Simulación de ondas del agua: 60 → 30 fps, distancia 2 → 1.
+- Rayos de oclusión ambiental 4 → 3.
+- Resolución de sombras 2560 → 2048.
+- Resultado medido: ~69 FPS a mediodía despejado con todo el modpack.
+
+### Mods nuevos
+- Icy's Better Horses (+ Modonomicon; GeckoLib ya estaba).
+- Horsing Around (hambre visible montando, teletransportar animales).
+- InteractiveStuff (versión Fabric, funciona con Connector).
+
+### Texturas nuevas
+- **Move Those Hands 1.3.2** en lugar de Punchy refined (archivo bajado por el usuario, revisado: solo animaciones json y sonidos).
+- **CutMark: espada y pala 3D**, adaptadas a 1.21.1 a partir del pack original (revisado: solo modelos/texturas; el .lua es de Hold My Items y no se usa). Las piezas con giros no permitidos en 1.21.1 se giran con el sistema de NeoForge para que queden idénticas.
+- **Fresh Skeleton Physics 1.2.0** (versión de 1.21.2–1.21.8 adaptada a 1.21.1) con las texturas de esqueleto de Faithful 32x, para que no choque con las de Mobs Refreshed. El Wither sigue siendo el de Boss Refreshed.
+
+### NO publicados en el GitHub
+Move Those Hands, CutMark y Fresh Skeleton Physics (adaptado) son obra ajena sin permiso para redistribuir: no se suben al GitHub público. Están en la carpeta del Escritorio "Texturas para tu novia" para pasárselos a mano (van en su carpeta resourcepacks).
+Lista en keo-pack-tools/no_subir.txt.
+
+### Pendiente
+- "Immersive Ride": no existe un mod con ese nombre exacto; falta el enlace.
+
+---
+
 ## 20 de diciembre de 2026 (segunda ronda)
 
 ### Vueltos a poner (a pedido)

@@ -1,4 +1,3 @@
-minecraft:music/game/dry_hands
 minecraft:records/ward
 minecraft:records/bounce
 minecraft:records/chirp
@@ -6,3 +5,4 @@ minecraft:music/game/living_mice
 minecraft:music/game/shores
 minecraft:music/game/infinite_amethyst
 minecraft:music/game/creative/aria_math
+minecraft:music/game/water/axolotl
