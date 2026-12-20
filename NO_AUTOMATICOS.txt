@@ -1,0 +1,33 @@
+Estos archivos no estan en Modrinth: van en el zip, no se actualizan solos:
+mods/Cinematic Interaction-NeoForge-1.21.1-0.18.30.jar
+mods/LivingWind-NeoForge-1.21.1-v1.4.2.jar
+mods/alltheleaks-1.1.8+1.21.1-neoforge.jar
+mods/balm-neoforge-1.21.1-21.0.56.jar
+mods/betterfpsdist-1.21-6.0.jar
+mods/chunksending-1.21-2.9.jar
+mods/clientcrafting-1.21-2.1.jar
+mods/connectivity-1.21.1-7.6.jar
+mods/cupboard-1.21-3.5.jar
+mods/farsight-1.21.1-4.5.jar
+mods/fastasyncworldsave-1.21-2.6.jar
+mods/gpumemleakfix-1.21-1.8.jar
+mods/kotlinforforge-5.11.0-all.jar
+mods/limitedchunks-1.21-4.1.jar
+mods/mineboard-neoforge-1.21.1-0.1.0-beta.1.jar
+mods/recipeessentials-1.21-4.0.jar
+mods/smoothchunk-1.21-4.1.jar
+mods/snappy_blocks-0.0.96-1.21.1-neoforge.jar
+mods/structureessentials-1.21.1-5.0.jar
+mods/toofast-1.21.0-0.4.3.6.jar
+mods/touch_n_motion_neoforge_1.21.1_1.0.5.jar
+mods/vanilla_timber-2.4.36-1.21.1-neoforge.jar
+mods/voxy-0.2.14-alpha.jar
+mods/weatherglass-0.6.2-1.21.1-neoforge.jar
+resourcepacks/AL's 3D Potions 1.1.1.zip
+resourcepacks/Capybara Totem 3D.zip
+resourcepacks/Whimscape Letras y Menu.zip
+resourcepacks/§2p1kl's 3D Items§r§0.zip
+shaderpacks/BSL_v10.1.1 + Clrwl_1.0.5.zip
+shaderpacks/Derivative-26.4_pre2.zip
+shaderpacks/Eclipse-Shader-Unstable.zip
+shaderpacks/Skylec v4.zip

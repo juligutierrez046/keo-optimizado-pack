@@ -1,0 +1,12 @@
+name = "handson_vanilla-neoforge-1.21.1-1.2.9.jar"
+filename = "handson_vanilla-neoforge-1.21.1-1.2.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vXV0SE04/versions/em0MnQSo/handson_vanilla-neoforge-1.21.1-1.2.9.jar"
+hash-format = "sha512"
+hash = "849eb69f23ebf81e8715442905287793031c96273387a71221a25a8154cd478f10e2b099da0fe05659a9a304342092a722ed45cfda12abf6a8462c3e3c86d6ef"
+
+[update.modrinth]
+mod-id = "vXV0SE04"
+version = "em0MnQSo"

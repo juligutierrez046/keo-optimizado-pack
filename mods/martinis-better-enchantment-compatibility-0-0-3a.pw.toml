@@ -1,0 +1,12 @@
+name = "martinis-better-enchantment-compatibility-0.0.3a.jar"
+filename = "martinis-better-enchantment-compatibility-0.0.3a.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LymXMUeN/versions/VrJCXBxr/martinis-better-enchantment-compatibility-0.0.3a.jar"
+hash-format = "sha512"
+hash = "84810bd893d4d3269639354ccf112e60deb4e720cefdcf9485a95650be63094970ff44a37654c0d76284b6c959d1e5f351b850825ac38160ae26572063be9dd2"
+
+[update.modrinth]
+mod-id = "LymXMUeN"
+version = "VrJCXBxr"

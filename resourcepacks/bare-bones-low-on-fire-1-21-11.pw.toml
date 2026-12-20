@@ -1,0 +1,12 @@
+name = "Bare Bones Low On Fire 1.21.11.zip"
+filename = "Bare Bones Low On Fire 1.21.11.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vcDllg0H/versions/jbdwjGu8/Bare%20Bones%20Low%20On%20Fire%201.21.11.zip"
+hash-format = "sha512"
+hash = "977f6e884acfc827ca10cd8025cf60a5d403a827a02bc7752834a2637757c5669e33bb8d036e0e55ee9fef2d713a3184a258b95ba82fc212dd5556f4f2e8bb99"
+
+[update.modrinth]
+mod-id = "vcDllg0H"
+version = "jbdwjGu8"

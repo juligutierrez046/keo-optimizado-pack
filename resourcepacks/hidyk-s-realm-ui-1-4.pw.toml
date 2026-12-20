@@ -1,0 +1,12 @@
+name = "Hidyk's Realm UI 1.4.zip"
+filename = "Hidyk's Realm UI 1.4.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TRO9ytme/versions/KlpdOPAh/Hidyk%27s%20Realm%20UI%201.4.zip"
+hash-format = "sha512"
+hash = "ca2103098dcb79aa9c25e9cf07163cf911b648b9268083954049d0cc95f0185e14a1869ffb6195c16f5794c2598cc2d973a7034102e55a41292ce511422d4711"
+
+[update.modrinth]
+mod-id = "TRO9ytme"
+version = "KlpdOPAh"

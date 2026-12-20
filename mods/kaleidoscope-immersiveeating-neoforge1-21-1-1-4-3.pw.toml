@@ -1,0 +1,12 @@
+name = "kaleidoscope_ImmersiveEating-neoforge1.21.1-1.4.3.jar"
+filename = "kaleidoscope_ImmersiveEating-neoforge1.21.1-1.4.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SI33d5HH/versions/cq5kSjUg/kaleidoscope_ImmersiveEating-neoforge1.21.1-1.4.3.jar"
+hash-format = "sha512"
+hash = "bf7c149279009d06ca99b57c5714723ecd750fc389920c101b1f03aa8c9319ece23c143ba0da323c4550528e15bf49d3d994543dd7b2a681445880306d090acf"
+
+[update.modrinth]
+mod-id = "SI33d5HH"
+version = "cq5kSjUg"

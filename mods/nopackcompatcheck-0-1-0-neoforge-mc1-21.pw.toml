@@ -1,0 +1,12 @@
+name = "nopackcompatcheck-0.1.0-neoforge-mc1.21+.jar"
+filename = "nopackcompatcheck-0.1.0-neoforge-mc1.21+.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1agMh8Z8/versions/4HyVYuUX/nopackcompatcheck-0.1.0-neoforge-mc1.21%2B.jar"
+hash-format = "sha512"
+hash = "2423e1836e69376158f449492d446eee74b85a437be71cbb1b4912fe116dbe62ada223e0d91739b1d9b4849c67c3682a801dca0becbf7ef61c9a2745efab9bff"
+
+[update.modrinth]
+mod-id = "1agMh8Z8"
+version = "4HyVYuUX"

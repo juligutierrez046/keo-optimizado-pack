@@ -1,0 +1,12 @@
+name = "punchy-2.7e-neoforge-1.21.1.jar"
+filename = "punchy-2.7e-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8aoMKplv/versions/VLH9BG2z/punchy-2.7e-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "179d5539b617589b58efa22d8d9428c152a3044ad3dc64de234f423532368495d7392051ee7cdf3edbed436d460336a7f409dd80205093f3069b1f01ce74b5f8"
+
+[update.modrinth]
+mod-id = "8aoMKplv"
+version = "VLH9BG2z"

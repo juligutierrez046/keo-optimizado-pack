@@ -1,0 +1,12 @@
+name = "Fantasy_Ores_v9.zip"
+filename = "Fantasy_Ores_v9.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xVkvLQrG/versions/OSVyat0u/Fantasy_Ores_v9.zip"
+hash-format = "sha512"
+hash = "38eef987ef217a206648448559bd5647f665b753edcc3ffefdc85503ea849d59dad715ae5fc720108c609d4649295b5101d4a327b6224f07266099195ca4b457"
+
+[update.modrinth]
+mod-id = "xVkvLQrG"
+version = "OSVyat0u"

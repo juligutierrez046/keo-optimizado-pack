@@ -1,0 +1,12 @@
+name = "Bare Bones x FA+Player.zip"
+filename = "Bare Bones x FA+Player.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6RLMyIXk/versions/SXB6EdFI/Bare%20Bones%20x%20FA%2BPlayer.zip"
+hash-format = "sha512"
+hash = "1b9e1df1c1baf816c8a5d8e480349370fb6170f87545e9d0234786ea41f310fe5ca21a5882f2a68960aa6b0fe3a7eeb0b266a944e409bda6cafc9dbc3ed56066"
+
+[update.modrinth]
+mod-id = "6RLMyIXk"
+version = "SXB6EdFI"

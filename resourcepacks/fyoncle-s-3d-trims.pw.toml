@@ -1,0 +1,12 @@
+name = "Fyoncle's 3D Trims.zip"
+filename = "Fyoncle's 3D Trims.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ik3Z3RFx/versions/RX7VuqZF/Fyoncle%27s%203D%20Trims.zip"
+hash-format = "sha512"
+hash = "6d007f14c2e4860f37cca4ba7ae11a61bceca89e5bd307b08f606186fdf2d56d1e6aec4c62b22c90be453dca11b9e76bdae588542673f427936b64a123b414c9"
+
+[update.modrinth]
+mod-id = "Ik3Z3RFx"
+version = "RX7VuqZF"

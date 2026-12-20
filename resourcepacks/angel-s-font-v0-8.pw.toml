@@ -1,0 +1,12 @@
+name = "Angel's_Font_v0.8.zip"
+filename = "Angel's_Font_v0.8.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UuvUPWUV/versions/Lx6xKhmA/Angel%27s_Font_v0.8.zip"
+hash-format = "sha512"
+hash = "d455c8b5ffbacd2c3b324780fd27df707fe558c470c0d2190acaf898f561d98a61fd0f7c854010deab2bb42f49770cf4da02b943a6816c2369253b8bae73aa9a"
+
+[update.modrinth]
+mod-id = "UuvUPWUV"
+version = "Lx6xKhmA"

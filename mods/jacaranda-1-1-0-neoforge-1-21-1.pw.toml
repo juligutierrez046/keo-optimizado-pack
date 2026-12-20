@@ -1,0 +1,12 @@
+name = "jacaranda-1.1.0-neoforge-1.21.1.jar"
+filename = "jacaranda-1.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yLDE8hgv/versions/3VJVgqR0/jacaranda-1.1.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "868fae340a089d393f26a1a5eee1233640d7e3e74c5be24891fbf33909a88aa3975edb3fea3b2cecc64d4c6274dc256f0ea7663ab626102cc6d9e87838e932b8"
+
+[update.modrinth]
+mod-id = "yLDE8hgv"
+version = "3VJVgqR0"
