@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "leanStrength": 0.35,
+  "maxLean": 35.0,
+  "cameraLean": 1.0,
+  "thirdPersonRoll": 0.3,
+  "leanModels": true,
+  "bobVertical": 0.9,
+  "bobHorizontal": 0.5,
+  "landingStrength": 1.0,
+  "fovBoost": 0.1
+}

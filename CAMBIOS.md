@@ -28,8 +28,10 @@ Archivo: shaderpacks/Eclipse-Shader-Unstable.zip.txt
 Move Those Hands, CutMark y Fresh Skeleton Physics (adaptado) son obra ajena sin permiso para redistribuir: no se suben al GitHub público. Están en la carpeta del Escritorio "Texturas para tu novia" para pasárselos a mano (van en su carpeta resourcepacks).
 Lista en keo-pack-tools/no_subir.txt.
 
-### Pendiente
-- "Immersive Ride": no existe un mod con ese nombre exacto; falta el enlace.
+### Immersive Ride
+- Instalado (1.0.2, bajado por el usuario desde CurseForge; revisado: solo código del mod, sin dependencias).
+- Probado montado a caballo con F5: sin cierres.
+- El enlace directo de CurseForge no funciona, así que NO llega solo a la novia: está en "Texturas para tu novia" (va en su carpeta mods).
 
 ---
 

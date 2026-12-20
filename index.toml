@@ -54,7 +54,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "37cbedeae6a64e27123e7f6996cbacf4bf56c593b9a5fc33ecd929604764748e"
+hash = "18dc18c8dec9beb3dd19a1f834ea48f6956769e331413b8d095fe2af959101e6"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -450,7 +450,7 @@ hash = "4067e50c6833df6619e511f2bc09630f16fa22e61cf250a8abbf3354afbe14f0"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "9b3809f6223d59d44b3359e0443cc2a04a83bdae3cd9e27f12e41b35972483b5"
+hash = "82c9c98298f801b7f7cf003390183640e28a7a0abf96073a19ba7c805e1fef96"
 
 [[files]]
 file = "config/fallingleaves.json"
@@ -510,7 +510,7 @@ hash = "b84a01b042d6c6701884155b7bcc054f8ceb4d37acea124599e6b571f8936389"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "0ca5b749c6dada6116e255eb3d4fc0bd4a715b3b62ca7517ac25343c2e8738a5"
+hash = "fd15317187bccc243af4ca925121b465b5bac64e6ffbe10928a0542fdfdac12c"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -565,6 +565,10 @@ file = "config/immersive_optimization.json"
 hash = "f9f659cb4f4ceae74493953655b20507a24ba1721aaa95285614e3218e0b4699"
 
 [[files]]
+file = "config/immersiveride.json"
+hash = "e4c88ba03e106712429f887a4bea05a52383f9c407db16b10078594ec1701a61"
+
+[[files]]
 file = "config/interactivestuff.json"
 hash = "cc2c6018a4a47516bb4806c5f2b5df58fce0a8c373e77f584afa361a914c109d"
 
@@ -590,7 +594,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "76a7c848ab49d20c99e658e8ef55de0311beb1976480c15e75143b6259b42c86"
+hash = "6bfd98f6c7188c7a818fa72380e929ac236dc3a50ce12d624c4e24d674650bee"
 
 [[files]]
 file = "config/ixeris.toml"
@@ -702,15 +706,19 @@ hash = "e96a3a3dc566e12a7c8477e68b4fae2848f26d24d58179e489b4b934cca96d22"
 
 [[files]]
 file = "config/ji-afk-cinematic/music-history.txt"
-hash = "3e849bd90a8eec81545c7d04a7550d535f1b8f86a6e15b6fb64d6816010dc354"
+hash = "39da2aa8a10cbcc6d12b20d56d3d14f43aa40907432b5437f0158dc15106f531"
 
 [[files]]
 file = "config/ji-afk-cinematic/music-schedule-v1.txt"
-hash = "0ec44c3052be782414c9cd0efc664130c47f77d160facaef93b22631271b3b63"
+hash = "b4c5c61b4829014c85a4ac5bacbc462dd04fff9434eb4a5e6cef3e0c8b76e450"
 
 [[files]]
 file = "config/ji-afk-cinematic/music-sounds.txt"
-hash = "3e849bd90a8eec81545c7d04a7550d535f1b8f86a6e15b6fb64d6816010dc354"
+hash = "39da2aa8a10cbcc6d12b20d56d3d14f43aa40907432b5437f0158dc15106f531"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/48cb488e1901fef66accf7f83c0ef43bee019290a20e621b3a7ab4be55c85dc7.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
 file = "config/ji-afk-cinematic/seen-worlds/49844ce43dff8d57859c23a23a58f6b844482ca62db178cf939b02b050966ee1.seen"
@@ -730,6 +738,10 @@ hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
 file = "config/ji-afk-cinematic/seen-worlds/6bb4d234a346af3868ded64bd46b4f38d1e668976cf9c73815044942081d2437.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/772a54941eb3ae0fc2aaaecafc0237f8e0a1bad2b7b9f575d9ed8b5fe4ea4818.seen"
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
@@ -1018,7 +1030,7 @@ hash = "671ee75b5333f98d3a9b92fcfcc79c7df7a6b4c0e5cda025a7b449ab79562b2b"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "ea67728c59a5b2c8ae4aa660e4babd37131c88e35bf940e0c74d62787c81f530"
+hash = "8d725920e44b683232269140075229f6e50ef28a78ec2c234c798b02ba3780e0"
 
 [[files]]
 file = "config/rustling_leaves-client.toml"
@@ -1442,7 +1454,7 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "4201a01f53e239a1cbca498720ec4711a6c53268384806e6acd3fe3bf72ae70b"
+hash = "9fe5950c1ad666ee3098ea3d9ecb1790e8b1eb4a708269c4136efd44ea88aef4"
 
 [[files]]
 file = "mods/accessories-neoforge-1-1-0-beta-54-1-21-1.pw.toml"
