@@ -32,6 +32,10 @@ Sube al apagar: Eclipse +77 · KJ Foliage + Rustling juntos +46 (KJ solo ~+17, R
 Sin efecto medible: Subtle Effects, Sound Physics, Presence Footsteps, Continuity/CIT.
 No se quitó nada.
 
+### KJ Foliage quitado (a pedido); Rustling Leaves se queda
+- Con Eclipse High: de ~70 a ~95 FPS en el mismo lugar.
+- Comparación de Voxy (sin KJ, 512 chunks): Voxy nuevo + SeedGen ~94 (dos pruebas: 88 y 100), Voxy nuevo sin SeedGen ~105, Voxy viejo + World Gen V2 ~87, Voxy viejo solo ~89. Las diferencias están dentro de lo que varía entre pruebas: el Voxy nuevo no es el culpable. Se deja el actual.
+
 ### NO publicados en el GitHub
 Move Those Hands, CutMark y Fresh Skeleton Physics (adaptado) son obra ajena sin permiso para redistribuir: no se suben al GitHub público. Están en la carpeta del Escritorio "Texturas para tu novia" para pasárselos a mano (van en su carpeta resourcepacks).
 Lista en keo-pack-tools/no_subir.txt.

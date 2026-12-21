@@ -1,8 +1,0 @@
-name = "kj-foliage-neoforge-1.21.1-2.0.0.jar"
-filename = "kj-foliage-neoforge-1.21.1-2.0.0.jar"
-side = "both"
-
-[download]
-url = "https://mediafilez.forgecdn.net/files/10000/358/kj-foliage-neoforge-1.21.1-2.0.0.jar"
-hash-format = "sha512"
-hash = "9ca962b6e420eb3363d51b745cb0221340e1f6e41705df938a7b7c0a79fd12fb3a7d225f577d2b6e66f7988961208489ac20eeb1aefc06d150b083b44be98e13"
