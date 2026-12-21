@@ -54,7 +54,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "9dac49bdfab5d82e73954b468637d31756eef9730102d8aff4568b6f8bf6291d"
+hash = "319d5dad7f1097df77274bc1d9825b3c5f06eb8b3e6ee2d07be798ddd0fa1e7e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -450,7 +450,7 @@ hash = "4067e50c6833df6619e511f2bc09630f16fa22e61cf250a8abbf3354afbe14f0"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "c9eddbd1e4bea598a0817a29ca294a8a3ebe9c3a3737ed3a887796649eb7de5c"
+hash = "e375abcf9ef7edfc147a813c4b12dde3e8f9a7089ef3cf52abe27a7ececbcbad"
 
 [[files]]
 file = "config/fallingleaves.json"
@@ -510,7 +510,7 @@ hash = "b84a01b042d6c6701884155b7bcc054f8ceb4d37acea124599e6b571f8936389"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "dbb1ef5f62271ff1bdeddee72676451bf9d6a681ba94ee6c6bb4f4730d52ccbe"
+hash = "845dbc57dbfa455fd127ed2d8578740ab3a10358543ccfc696fc8b40d04dba18"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -594,7 +594,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "9824ab90ee05eb4efe5b94614926f4bbe34166108050ae0e3d064eb825ccb76c"
+hash = "36fe022706af125105fc1027feb50485a2924314582efdfaf58271e6a30aac33"
 
 [[files]]
 file = "config/ixeris.toml"
@@ -706,15 +706,15 @@ hash = "e96a3a3dc566e12a7c8477e68b4fae2848f26d24d58179e489b4b934cca96d22"
 
 [[files]]
 file = "config/ji-afk-cinematic/music-history.txt"
-hash = "c32aa1d36586bb4e50f20f630ae3b23e0752810c0e0c485d96da22fc4b29935e"
+hash = "40634f9a912e26ff49efdf85f9c6a84ae08f54689925bc69ded6b8c30217c702"
 
 [[files]]
 file = "config/ji-afk-cinematic/music-schedule-v1.txt"
-hash = "3c610e84b830dfb5cb58682108d81906297bf66d5ed01025493cc4032ba999ae"
+hash = "e0bf9ebac21f43051d5606e54d9da8e79c9694a4ecfe2697049d48c711048d5b"
 
 [[files]]
 file = "config/ji-afk-cinematic/music-sounds.txt"
-hash = "c32aa1d36586bb4e50f20f630ae3b23e0752810c0e0c485d96da22fc4b29935e"
+hash = "40634f9a912e26ff49efdf85f9c6a84ae08f54689925bc69ded6b8c30217c702"
 
 [[files]]
 file = "config/ji-afk-cinematic/seen-worlds/0598a230d157223f13e36ace808aaefc0f2075de1fbf4adc052817d960489e03.seen"
@@ -786,6 +786,10 @@ hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
 file = "config/ji-afk-cinematic/seen-worlds/772a54941eb3ae0fc2aaaecafc0237f8e0a1bad2b7b9f575d9ed8b5fe4ea4818.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/7dd6f938fab7e990d8b8cece3dc1f0c2d38df4d7bba6e51e7f2f3f7164731503.seen"
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
@@ -1138,7 +1142,7 @@ hash = "671ee75b5333f98d3a9b92fcfcc79c7df7a6b4c0e5cda025a7b449ab79562b2b"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "892eacd3549cd775899282803d224463684874f54a03fe67b5016ec719d501aa"
+hash = "7e16925f878c9683b34410b2c79ddc92679ca1e17c089cea644eac194e3b9bf3"
 
 [[files]]
 file = "config/rustling_leaves-client.toml"
@@ -1538,15 +1542,15 @@ hash = "1d11cc31bfba989861667c612cd617e3d67fc62811e67e6e7f325cc0e920dc94"
 
 [[files]]
 file = "config/voxy-config.json"
-hash = "b45662e4f25233bfa345325ae551000e6a393205d394a8c8bae949ac2d429828"
+hash = "4112f3d8d8489217b8d1778fc45f065f1db562e9e292b569234d386bf03dbe46"
 
 [[files]]
 file = "config/voxy-server.toml"
 hash = "7e01a13f7ca84fcd491f57f4a0a79f41f6a9db138ed75ef213f5a1a3d946eb76"
 
 [[files]]
-file = "config/voxyseedgen.json"
-hash = "35237ab1a72bd4846245298bba4b5efe03718adc0e281a8cff5fa090cfe03c71"
+file = "config/voxyworldgenv2.json"
+hash = "11f2f85c884296d5a8055b23eb0edf8313066eb3f579eda8043ae8a1797a6cca"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -1562,7 +1566,7 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "a910d57e0384c7183307bac388395943728a5ca6d2bc8497e287b9e8d055772a"
+hash = "3d69c69809e6df7f2bfc8997887567be86eb1951e741c66e63b576028eda82ea"
 
 [[files]]
 file = "mods/accessories-neoforge-1-1-0-beta-54-1-21-1.pw.toml"
@@ -2500,18 +2504,13 @@ hash = "85732d83b27b98436edbc0ffe7ebc117ae3037e03d68dc2141b82e174f3b1e9b"
 metafile = true
 
 [[files]]
-file = "mods/voxy-0-6-0.pw.toml"
-hash = "aca34f24b609a9042424804a2ad50e8a2f6380b61adf51489dd2ac10e0a3f7f2"
-metafile = true
+file = "mods/voxy-0.2.14-alpha.jar"
+hash = "6866835c0495ca9be88a9eee8cbad03f4629115dd408e5c9e2deac2548ebd628"
 
 [[files]]
-file = "mods/voxy-seedgen-0-3-1-1-21-1-neoforge.pw.toml"
-hash = "d9771362253f3a457bd0bd44419c550fa7daa58b4a3b41f1949583c69b5347a1"
+file = "mods/voxy-world-gen-v2-neoforge-1-21-1-2-4-2.pw.toml"
+hash = "0cd01f3e3eafef9336ef3a198f29364fcc495404409872c5ff1f3e2fc6deda5e"
 metafile = true
-
-[[files]]
-file = "mods/voxypanel-1.0.0.jar"
-hash = "7f1693be4e72d07e86bf49326682cf42547109ff23517c68ab09afaf248e7fa9"
 
 [[files]]
 file = "mods/waystones-neoforge-1-21-1-21-1-32.pw.toml"

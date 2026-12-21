@@ -1,5 +1,5 @@
 Estos archivos no estan en Modrinth ni CurseForge: se suben tal cual a este GitHub:
-mods/voxypanel-1.0.0.jar
+mods/voxy-0.2.14-alpha.jar
 resourcepacks/AL's 3D Potions 1.1.1.zip
 resourcepacks/Capybara Totem 3D.zip
 resourcepacks/Fresh Flowers and Plants 1.21.1.zip
