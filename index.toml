@@ -54,7 +54,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "319d5dad7f1097df77274bc1d9825b3c5f06eb8b3e6ee2d07be798ddd0fa1e7e"
+hash = "29653c4fc8597026daf8d2df3cd4c7e79204d730bca00364fe41a0dd83a4d508"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -202,7 +202,7 @@ hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
 
 [[files]]
 file = "config/chunky/tasks/minecraft/overworld.properties"
-hash = "c9b9f901d4c146459193ed38c9e9774f2e70fd665fdde0aeae36059f717bde38"
+hash = "61e271244213e6ab1e375581644ae41f60d83f5ab8a617b2c47cfedad8f1fc82"
 
 [[files]]
 file = "config/cinematic-client.toml"
@@ -450,7 +450,7 @@ hash = "4067e50c6833df6619e511f2bc09630f16fa22e61cf250a8abbf3354afbe14f0"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "e375abcf9ef7edfc147a813c4b12dde3e8f9a7089ef3cf52abe27a7ececbcbad"
+hash = "2c60fda84f7d8e68900c3f28fe78fca141a268257f5ef24ecc33dad16c02b2ca"
 
 [[files]]
 file = "config/fallingleaves.json"
@@ -510,7 +510,7 @@ hash = "b84a01b042d6c6701884155b7bcc054f8ceb4d37acea124599e6b571f8936389"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "845dbc57dbfa455fd127ed2d8578740ab3a10358543ccfc696fc8b40d04dba18"
+hash = "5d4f566d2f87ee2dae595290fc9f9524b157aafd3da2cf0b60a1712aed6033dc"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -594,7 +594,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "36fe022706af125105fc1027feb50485a2924314582efdfaf58271e6a30aac33"
+hash = "fe4beab3221383b501a2399d6cb77cfd8c1a9ff6262d2b55aace2baa9136d9fe"
 
 [[files]]
 file = "config/ixeris.toml"
@@ -885,6 +885,10 @@ file = "config/ji-afk-cinematic/seen-worlds/e1ac30188dfa4c55a68cb07de2f5d2a07c96
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
+file = "config/ji-afk-cinematic/seen-worlds/e2a744d5b89c13dcbb74de005b51253e2f09ff0b6a6fbcf8a17ff0b8ebae15d2.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
 file = "config/ji-afk-cinematic/seen-worlds/eae801c55e7a570fc8d8578ed248415a5c978e4a1ee15655e4013d2330f60abc.seen"
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
@@ -1142,7 +1146,7 @@ hash = "671ee75b5333f98d3a9b92fcfcc79c7df7a6b4c0e5cda025a7b449ab79562b2b"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "7e16925f878c9683b34410b2c79ddc92679ca1e17c089cea644eac194e3b9bf3"
+hash = "64ceb560ae4a207a1b64392a4caf79512934d87942e6d7337d93bc936cd7f734"
 
 [[files]]
 file = "config/rustling_leaves-client.toml"
@@ -1549,8 +1553,8 @@ file = "config/voxy-server.toml"
 hash = "7e01a13f7ca84fcd491f57f4a0a79f41f6a9db138ed75ef213f5a1a3d946eb76"
 
 [[files]]
-file = "config/voxyworldgenv2.json"
-hash = "11f2f85c884296d5a8055b23eb0edf8313066eb3f579eda8043ae8a1797a6cca"
+file = "config/voxyseedgen.json"
+hash = "35237ab1a72bd4846245298bba4b5efe03718adc0e281a8cff5fa090cfe03c71"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -1566,7 +1570,7 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "3d69c69809e6df7f2bfc8997887567be86eb1951e741c66e63b576028eda82ea"
+hash = "eab893b943dbb13cc667bd621f1e84c8786a7b690be8cb5c4116458b82be96c6"
 
 [[files]]
 file = "mods/accessories-neoforge-1-1-0-beta-54-1-21-1.pw.toml"
@@ -2508,8 +2512,8 @@ file = "mods/voxy-0.2.14-alpha.jar"
 hash = "6866835c0495ca9be88a9eee8cbad03f4629115dd408e5c9e2deac2548ebd628"
 
 [[files]]
-file = "mods/voxy-world-gen-v2-neoforge-1-21-1-2-4-2.pw.toml"
-hash = "0cd01f3e3eafef9336ef3a198f29364fcc495404409872c5ff1f3e2fc6deda5e"
+file = "mods/voxy-seedgen-0-3-1-1-21-1-neoforge.pw.toml"
+hash = "d9771362253f3a457bd0bd44419c550fa7daa58b4a3b41f1949583c69b5347a1"
 metafile = true
 
 [[files]]
@@ -2599,7 +2603,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "8a8e5d0a7826cfc5a97c2c369411ed983ff02791be576b240f89e4e8fe9c9c68"
+hash = "8acd497a0adf6de4a791ef839c1f1928d9d6aa26b800557c88d2f965f96dc19f"
 preserve = true
 
 [[files]]

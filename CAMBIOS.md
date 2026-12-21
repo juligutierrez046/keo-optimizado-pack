@@ -41,6 +41,10 @@ No se quitó nada.
 - Distancia de Voxy: 512 chunks. Configs viejas restauradas (voxy-client.toml, voxy-config.json, voxy-server.toml, voxyworldgenv2.json).
 - Probado: abre y F5 funciona. Copia del Voxy nuevo en keo_backup_v11/quitados/voxy_nuevo.
 
+### 21-dic: Voxy SeedGen en vez de World Gen V2 (a pedido)
+- Voxy 0.2.14 se queda. Voxy World Gen V2 → Voxy SeedGen 0.3.1 (acepta Voxy 0.2 en adelante). Config: 2 hilos, estructuras, árboles y agua.
+- SUBIDO SIN PROBAR por pedido del usuario (tenía Valorant abierto). Copia de World Gen V2 en keo_backup_v11/quitados/wgv2.
+
 ### NO publicados en el GitHub
 Move Those Hands, CutMark y Fresh Skeleton Physics (adaptado) son obra ajena sin permiso para redistribuir: no se suben al GitHub público. Están en la carpeta del Escritorio "Texturas para tu novia" para pasárselos a mano (van en su carpeta resourcepacks).
 Lista en keo-pack-tools/no_subir.txt.
