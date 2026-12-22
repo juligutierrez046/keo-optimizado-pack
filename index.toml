@@ -2614,7 +2614,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "8acd497a0adf6de4a791ef839c1f1928d9d6aa26b800557c88d2f965f96dc19f"
+hash = "28df80d08dc8324ff07ad90a8b5979e0d3deb4355cdde664076f4a3206835ca4"
 preserve = true
 
 [[files]]
@@ -2819,6 +2819,10 @@ hash = "5e0d1a91a6a03625267dbe904292baad29270dd41b71c45fc75760ddf879fb87"
 [[files]]
 file = "shaderpacks/Eclipse-Shader-Unstable.zip"
 hash = "475a56da7ff961a2bac4f67269e12399ebf100091e93b48474938d519388dd5f"
+
+[[files]]
+file = "shaderpacks/Eclipse-Shader-Unstable.zip.txt"
+hash = "7641c910ffa63483a609193bc549454a3ceaeeb37b40b5ee1e281eaf25dbac12"
 
 [[files]]
 file = "shaderpacks/bliss-v2-1-2-chocapic13-shaders-edit.pw.toml"

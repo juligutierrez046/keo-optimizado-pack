@@ -76,6 +76,10 @@ No se quitó nada.
 - Quitado Let it Snow.
 - FPS con Eclipse: antes 84 en primera persona y 101 en tercera; después 160 y 143 (con la ventana activa).
 
+### Ajustes para la novia (22-dic)
+- Ahora se publican los ajustes de los shaders: le llega Eclipse con la misma configuración optimizada que tú (sombras 1536, distancia 96, filtro 9, niebla de luz 4).
+- Los ajustes de memoria de Java se agregaron al zip para importar en Prism (Keo-Optimizado-Prism.zip). Para su instancia ya creada hay que ponerlos a mano (instrucciones aparte).
+
 ### NO publicados en el GitHub
 Move Those Hands, CutMark y Fresh Skeleton Physics (adaptado) son obra ajena sin permiso para redistribuir: no se suben al GitHub público. Están en la carpeta del Escritorio "Texturas para tu novia" para pasárselos a mano (van en su carpeta resourcepacks).
 Lista en keo-pack-tools/no_subir.txt.
