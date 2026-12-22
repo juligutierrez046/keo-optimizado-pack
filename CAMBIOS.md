@@ -45,6 +45,37 @@ No se quitó nada.
 - Voxy 0.2.14 se queda. Voxy World Gen V2 → Voxy SeedGen 0.3.1 (acepta Voxy 0.2 en adelante). Config: 2 hilos, estructuras, árboles y agua.
 - SUBIDO SIN PROBAR por pedido del usuario (tenía Valorant abierto). Copia de World Gen V2 en keo_backup_v11/quitados/wgv2.
 
+### Instancia aparte "Keo Fabric" (21-dic, solo en tu PC, no subida al GitHub)
+- Se creó una copia del modpack en Fabric 1.21.1 (199 mods). "Keo Optimizado" (NeoForge) no se tocó.
+- Primer arranque falló por dos cosas, ya corregidas:
+  - Quitado Chloride: en Fabric choca con Sodium Extra, Reese's Sodium Options y Cubes Without Borders, que hacen lo mismo.
+  - C2ME cambiado de 0.4.0-alpha.0.30 a 0.3.0+alpha.0.153: la versión nueva pide Java 25 y Minecraft usa Java 21 (en NeoForge ya usabas la 0.3.0).
+  - Quitado MineBoard (juegos de mesa): su versión de Fabric viene mal empaquetada y hace crashear el juego al abrir. Solo existe esa versión.
+  - YUNG's Better Caves bajado de 3.1.7 a 3.1.6: el autor subió por error un archivo de desarrollo en la 3.1.7 que crashea el juego.
+  - Sodium y sus complementos bajados a las mismas versiones de NeoForge (Sodium 0.6.13, Iris 1.8.8, Sodium Extra 0.6.0, Reese's 1.8.3, Sodium Options API 1.0.10, Sodium Leaf Culling 1.0.1): Voxy 0.2.14 está hecho para Sodium 0.6 y con el 0.8 crasheaba.
+  - Desactivado Ixeris (optimización que separa la ventana del juego): en Fabric hacía que el juego se cerrara al crear la ventana.
+  - Arreglados 13 atajos de teclado con Ctrl/Shift/Alt en options.txt: el formato de NeoForge hacía que Fabric no cargara las opciones.
+  - Resultado: el juego abre hasta el menú (21-dic 18:12).
+- Los archivos quitados están guardados en la carpeta temporal fabric_quitados.
+- 21-dic: instancia "Keo Fabric" borrada a pedido (enviada a la Papelera de reciclaje).
+
+### Instancia nueva "Keo Optimized" (21-dic, solo en tu PC)
+- Modpack público Keo Optimized 2.0.0 (gokukeo, Modrinth) para Minecraft 26.4 Fabric: 19 mods de optimización y shaders. Huellas de todos los archivos verificadas.
+- Instalado Java 25 de Microsoft en la carpeta de Java de Prism (26.4 lo necesita), solo para esta instancia.
+- Le copié Eclipse con tu configuración y tus ajustes de video (12 chunks, pantalla completa, 260 FPS máx.).
+- Prueba de FPS con Eclipse: unos 160-179 en primera persona.
+- Voxy 0.2.21 + SeedGen (versión 26.3) probados a la fuerza en 26.4: crashea al abrir. Quitados.
+
+### Optimización de Keo Optimizado (22-dic)
+- ARREGLO IMPORTANTE: Voxy SeedGen hacía crashear el juego al dibujar el terreno lejano (está hecho para un Voxy más nuevo que el 0.2.14). Se volvió a Voxy World Gen V2 2.4.2, que sí funciona.
+- Actualizados 8 mods de optimización sin tocar sus configuraciones (revisado archivo por archivo): ImmediatelyFast 1.6.15, ModernFix 5.28.0, Lithium 0.15.4, EMF 3.3.17, ETF 7.2.11, Fast Paintings 1.3.2, BadOptimizations 3.0.1, Ixeris 4.7.1.
+- NO se actualizaron Sodium, Iris, Sodium Extra (rompen Voxy 0.2.14), C2ME (pide Java 25) ni ScalableLux (versión en pruebas).
+- MoreCulling: probado y descartado. Las versiones nuevas piden Sodium 0.8 y las viejas crashean con Sodium 0.6.13.
+- Eclipse (mismo preset High): sombras 2048 -> 1536, distancia de sombras 128 -> 96 bloques, filtro de sombras 13 -> 9 muestras, niebla de luz 6 -> 4 muestras.
+- Java: ajustes de memoria para pausas más cortas (solo en tu PC, va en la configuración de la instancia de Prism).
+- Quitado Let it Snow.
+- FPS con Eclipse: antes 84 en primera persona y 101 en tercera; después 160 y 143 (con la ventana activa).
+
 ### NO publicados en el GitHub
 Move Those Hands, CutMark y Fresh Skeleton Physics (adaptado) son obra ajena sin permiso para redistribuir: no se suben al GitHub público. Están en la carpeta del Escritorio "Texturas para tu novia" para pasárselos a mano (van en su carpeta resourcepacks).
 Lista en keo-pack-tools/no_subir.txt.
