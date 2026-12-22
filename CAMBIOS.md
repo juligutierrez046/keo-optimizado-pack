@@ -80,6 +80,11 @@ No se quitó nada.
 - Ahora se publican los ajustes de los shaders: le llega Eclipse con la misma configuración optimizada que tú (sombras 1536, distancia 96, filtro 9, niebla de luz 4).
 - Los ajustes de memoria de Java se agregaron al zip para importar en Prism (Keo-Optimizado-Prism.zip). Para su instancia ya creada hay que ponerlos a mano (instrucciones aparte).
 
+### Semillas en la mano (22-dic)
+- Probé un pack propio con la canasta de Fresh Flowers: se veía al revés y sin animaciones. Quitado.
+- Instalado Fresh Seeds 1.3.2 (j0intekk, Modrinth), el que usa Katsu: semillas en bolsita 3D en la mano. Va justo encima de p1kl's y CutMark. Funciona en 1.21.1 gracias a Modefite.
+- Subido al GitHub (22-dic). A la novia hay que ponérselo en su orden de texturas a mano (instrucciones en el Escritorio).
+
 ### NO publicados en el GitHub
 Move Those Hands, CutMark y Fresh Skeleton Physics (adaptado) son obra ajena sin permiso para redistribuir: no se suben al GitHub público. Están en la carpeta del Escritorio "Texturas para tu novia" para pasárselos a mano (van en su carpeta resourcepacks).
 Lista en keo-pack-tools/no_subir.txt.

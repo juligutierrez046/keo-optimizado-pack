@@ -1,0 +1,12 @@
+name = "Fresh Seeds 1.3.2.zip"
+filename = "Fresh Seeds 1.3.2.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/koLlIzIB/versions/bLhPkmzZ/Fresh%20Seeds%201.3.2.zip"
+hash-format = "sha512"
+hash = "93a6bec8dac90e2aaa38088dea67c7adb33ae478e0e81d9b907caff3eea84e5d33b73c443a56ff7fc719dc073f593df434582000424d75a66cb77f3c329d8064"
+
+[update.modrinth]
+mod-id = "koLlIzIB"
+version = "bLhPkmzZ"

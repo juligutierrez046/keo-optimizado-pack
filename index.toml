@@ -54,7 +54,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "d655842be269bb0f5364dffe275469ba1278d9d325e819e967bd7058657400a1"
+hash = "038aad00175c5e64580fdd17527a2aa87af56612d2d0e1c6626ad62033fbbf32"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -450,7 +450,7 @@ hash = "4067e50c6833df6619e511f2bc09630f16fa22e61cf250a8abbf3354afbe14f0"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "8ed267012c12e5275bdaa97077ad7ca2b11904502a145aaeb8318cec59c54e0a"
+hash = "a0f555fed81b0e5d6e630d32a63b31d9ddce1fcd3db827f27fcbc27366100eb9"
 
 [[files]]
 file = "config/fallingleaves.json"
@@ -510,7 +510,7 @@ hash = "b84a01b042d6c6701884155b7bcc054f8ceb4d37acea124599e6b571f8936389"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "34d50e24adabaf65683ca562b05afe2b3cadac29be78421983572b891dfaea79"
+hash = "e2836dfc1747f915476c1e3ea71fc597ccfc59347e1ed0f6cb7181a5c6e47581"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -594,7 +594,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "96f6cb78aff85f24a05a31f035ccd662eecb89dc5f07d3d20aad4f70c30dcd7f"
+hash = "9e935250010394d35a631e52d59c4f64eb63df52a9df4b0ba13424a1e34e68aa"
 
 [[files]]
 file = "config/ixeris.toml"
@@ -1162,7 +1162,7 @@ hash = "671ee75b5333f98d3a9b92fcfcc79c7df7a6b4c0e5cda025a7b449ab79562b2b"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "2fa74474a39672f0bbd84e059a089d5a6670081dcdf41d3c854a17a2aa12ca27"
+hash = "2a86482fdcce02faf0d56efb50d34cc2eb10f6d648877e8d5adaff7825da1352"
 
 [[files]]
 file = "config/rustling_leaves-client.toml"
@@ -1586,7 +1586,7 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "be1fdd9d1f028d43d2fa81ed048efaa428494bc851c41d4d256179d4e1731618"
+hash = "de0948e08894f6f3dddd4394a8d99a3823745b6a18d4e3d227ae263094c82c98"
 
 [[files]]
 file = "mods/accessories-neoforge-1-1-0-beta-54-1-21-1.pw.toml"
@@ -2614,7 +2614,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "28df80d08dc8324ff07ad90a8b5979e0d3deb4355cdde664076f4a3206835ca4"
+hash = "30bbfbcde5589a0127d553cfeb33a0d683aefa2dbc9bc57a10b6dd089768fcf0"
 preserve = true
 
 [[files]]
@@ -2749,6 +2749,11 @@ hash = "227da27f35f10f176c108c3fa6714d23c9de10461cc9f76203f434662dac62ba"
 metafile = true
 
 [[files]]
+file = "resourcepacks/fresh-seeds-1-3-2.pw.toml"
+hash = "1f6a78797e7632293a5326536bb260ad234e322707560bdf7cb05f720ff41296"
+metafile = true
+
+[[files]]
 file = "resourcepacks/freshanimations-v1-11-2-1-20.pw.toml"
 hash = "1c477b3502e710de3af6380ddac6f02282a65dde6d9693193cc135f96bc6bb17"
 metafile = true
@@ -2822,7 +2827,7 @@ hash = "475a56da7ff961a2bac4f67269e12399ebf100091e93b48474938d519388dd5f"
 
 [[files]]
 file = "shaderpacks/Eclipse-Shader-Unstable.zip.txt"
-hash = "7641c910ffa63483a609193bc549454a3ceaeeb37b40b5ee1e281eaf25dbac12"
+hash = "1003790fbaa82c40b9ca569835399c1fb56232dc14c869964b26856637799156"
 
 [[files]]
 file = "shaderpacks/bliss-v2-1-2-chocapic13-shaders-edit.pw.toml"
