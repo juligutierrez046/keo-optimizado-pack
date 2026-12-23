@@ -6,4 +6,5 @@ resourcepacks/Fresh Flowers and Plants 1.21.1.zip
 resourcepacks/Whimscape Letras y Menu.zip
 resourcepacks/§2p1kl's 3D Items§r§0.zip
 shaderpacks/BSL_v10.1.1 + Clrwl_1.0.5.zip
-shaderpacks/Eclipse-Shader-Unstable.zip
+shaderpacks/Eclipse High normal.zip
+shaderpacks/Eclipse Optimizado.zip

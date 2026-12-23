@@ -594,7 +594,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "9e935250010394d35a631e52d59c4f64eb63df52a9df4b0ba13424a1e34e68aa"
+hash = "3d3638471d1468197650185b95492e989c2ad1968b74914a41229ab713d6e285"
 
 [[files]]
 file = "config/ixeris.toml"
@@ -698,7 +698,7 @@ hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
 
 [[files]]
 file = "config/ji-afk-cinematic-incidents.json"
-hash = "1d3f594b503586b9420a68ea6baf85c8b642ce4b032899c25c3433c4d1f205fa"
+hash = "6bf3831172a217c2d32189b5ba40fd6c4d54db639d7ad07b5e04872bdb2bc4ca"
 
 [[files]]
 file = "config/ji-afk-cinematic.json"
@@ -2822,11 +2822,19 @@ file = "shaderpacks/BSL_v10.1.1 + Clrwl_1.0.5.zip"
 hash = "5e0d1a91a6a03625267dbe904292baad29270dd41b71c45fc75760ddf879fb87"
 
 [[files]]
-file = "shaderpacks/Eclipse-Shader-Unstable.zip"
+file = "shaderpacks/Eclipse High normal.zip"
 hash = "475a56da7ff961a2bac4f67269e12399ebf100091e93b48474938d519388dd5f"
 
 [[files]]
-file = "shaderpacks/Eclipse-Shader-Unstable.zip.txt"
+file = "shaderpacks/Eclipse High normal.zip.txt"
+hash = "b51113ade23611d52bd49ed421f739c23039b10a9cc25a2a747650043679fece"
+
+[[files]]
+file = "shaderpacks/Eclipse Optimizado.zip"
+hash = "475a56da7ff961a2bac4f67269e12399ebf100091e93b48474938d519388dd5f"
+
+[[files]]
+file = "shaderpacks/Eclipse Optimizado.zip.txt"
 hash = "1003790fbaa82c40b9ca569835399c1fb56232dc14c869964b26856637799156"
 
 [[files]]

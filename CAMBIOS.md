@@ -85,6 +85,12 @@ No se quitó nada.
 - Instalado Fresh Seeds 1.3.2 (j0intekk, Modrinth), el que usa Katsu: semillas en bolsita 3D en la mano. Va justo encima de p1kl's y CutMark. Funciona en 1.21.1 gracias a Modefite.
 - Subido al GitHub (22-dic). A la novia hay que ponérselo en su orden de texturas a mano (instrucciones en el Escritorio).
 
+### Dos versiones de Eclipse (23-dic)
+- "Eclipse Optimizado": High con los ajustes que casi no se notan (los de siempre). Queda elegido por defecto.
+- "Eclipse High normal": el High tal cual viene, sin tocar nada.
+- Las dos se eligen en Opciones > Video > Shaders. Subidas al GitHub con sus ajustes; a la novia le llegan solas.
+- El archivo viejo "Eclipse-Shader-Unstable.zip" se cambió de nombre (copia de los ajustes en la carpeta temporal shaders_backup).
+
 ### NO publicados en el GitHub
 Move Those Hands, CutMark y Fresh Skeleton Physics (adaptado) son obra ajena sin permiso para redistribuir: no se suben al GitHub público. Están en la carpeta del Escritorio "Texturas para tu novia" para pasárselos a mano (van en su carpeta resourcepacks).
 Lista en keo-pack-tools/no_subir.txt.
