@@ -1582,7 +1582,7 @@ hash = "7e01a13f7ca84fcd491f57f4a0a79f41f6a9db138ed75ef213f5a1a3d946eb76"
 
 [[files]]
 file = "config/voxyworldgenv2.json"
-hash = "11f2f85c884296d5a8055b23eb0edf8313066eb3f579eda8043ae8a1797a6cca"
+hash = "86cd1283c3560cc228998171e86e6b9f3ca65d3ce13d5f9ec3558189278b7cea"
 
 [[files]]
 file = "config/waystones-common.toml"
