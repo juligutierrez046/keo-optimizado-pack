@@ -91,6 +91,15 @@ No se quitó nada.
 - Las dos se eligen en Opciones > Video > Shaders. Subidas al GitHub con sus ajustes; a la novia le llegan solas.
 - El archivo viejo "Eclipse-Shader-Unstable.zip" se cambió de nombre (copia de los ajustes en la carpeta temporal shaders_backup).
 
+### Terreno lejano hasta 512 chunks (23-dic)
+- Voxy World Gen V2: distancia de generación 64 → 512 chunks (el máximo del mod). Antes solo generaba unos 1.000 bloques alrededor; ahora llega hasta donde Voxy dibuja (512).
+- Solo en tu PC por ahora (no subido al GitHub). Copia del ajuste anterior en la carpeta temporal (voxyworldgenv2.json.antes).
+
+### Arreglo: la novia no podía entrar a tu mundo de Essential (23-dic)
+- Causa: ella tenía Essential 1.3.10.8 y tú 1.5.3 (fijado). Al entrar, tu Essential le mandaba un mensaje que su versión no entiende y la sacaba ("Conexión perdida").
+- Ahora el GitHub lleva tu ajuste de Essential (versión fija 1.5.3 y cargador 1.8.3): a ella se le pone la misma versión sola al abrir el juego.
+- El radio de 512 del terreno lejano sigue solo en tu PC (a ella le llega 64).
+
 ### NO publicados en el GitHub
 Move Those Hands, CutMark y Fresh Skeleton Physics (adaptado) son obra ajena sin permiso para redistribuir: no se suben al GitHub público. Están en la carpeta del Escritorio "Texturas para tu novia" para pasárselos a mano (van en su carpeta resourcepacks).
 Lista en keo-pack-tools/no_subir.txt.

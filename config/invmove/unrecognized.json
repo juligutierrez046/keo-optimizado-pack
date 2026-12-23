@@ -2,7 +2,12 @@
   "allowMovement": {
     "dev.diorama.MapScreen": true,
     "com.pockyl.diegesis.impl.client.focus.FocusScreen": true,
-    "io.wispforest.accessories.client.gui.AccessoriesScreen": true
+    "io.wispforest.accessories.client.gui.AccessoriesScreen": true,
+    "net.minecraft.client.gui.screens.PauseScreen": true,
+    "com.quickskin.mod.client.gui.screen.PlayerSkinMenuScreen": true,
+    "gg.essential.gui.vigilancev2.VigilanceV2SettingsGui": true,
+    "net.minecraft.client.gui.screens.options.OptionsScreen": true,
+    "me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen": true
   },
   "hideBackground": {
     "dev.diorama.waypoint.WaypointEditScreen": true

@@ -54,7 +54,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "038aad00175c5e64580fdd17527a2aa87af56612d2d0e1c6626ad62033fbbf32"
+hash = "5986674b49d048696d1d9129e3896c9da7779452c404bb220fdc0ff2af407a97"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -202,7 +202,7 @@ hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
 
 [[files]]
 file = "config/chunky/tasks/minecraft/overworld.properties"
-hash = "61e271244213e6ab1e375581644ae41f60d83f5ab8a617b2c47cfedad8f1fc82"
+hash = "99b4347af9d78afb8971d14838eadc53198e362a8bf3023d4f4181c4389d1924"
 
 [[files]]
 file = "config/cinematic-client.toml"
@@ -450,7 +450,7 @@ hash = "4067e50c6833df6619e511f2bc09630f16fa22e61cf250a8abbf3354afbe14f0"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "a0f555fed81b0e5d6e630d32a63b31d9ddce1fcd3db827f27fcbc27366100eb9"
+hash = "fe3e830ab6461bf721b5c1b1b2fb9782c7a98d3dc8006acc937af8325b584cfa"
 
 [[files]]
 file = "config/fallingleaves.json"
@@ -510,7 +510,7 @@ hash = "b84a01b042d6c6701884155b7bcc054f8ceb4d37acea124599e6b571f8936389"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "e2836dfc1747f915476c1e3ea71fc597ccfc59347e1ed0f6cb7181a5c6e47581"
+hash = "ad7ee61954fbff7b9c835b6e2f196ddc062e2225879bd1c41a233d1df72c433f"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -582,7 +582,7 @@ hash = "b4306cfc19619ad78fad885566aabd12e642956c1bd8a11b533b5f37cd451621"
 
 [[files]]
 file = "config/invmove/unrecognized.json"
-hash = "3785074e30a247c74fe99a83549f04101991c5c7dc6735085547420bbbee0805"
+hash = "b8d5ea1cf3df07f5e411ef21a523956048c870f82b3b4bcf8a2c49aba196b5ac"
 
 [[files]]
 file = "config/invmove/vanilla.json"
@@ -833,6 +833,10 @@ file = "config/ji-afk-cinematic/seen-worlds/9cafece2a7cc4690a5b30df3e557951ffb0b
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
+file = "config/ji-afk-cinematic/seen-worlds/9d5d5f1e5c3836605bc4b48182f1ba3be978184333fbc350ab99024e5fdfbeb9.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
 file = "config/ji-afk-cinematic/seen-worlds/9daf933c0e8c2a9eeb588b74ecb7ac6ec3e91c22706f7fdb2f935048fab13a0a.seen"
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
@@ -849,6 +853,10 @@ file = "config/ji-afk-cinematic/seen-worlds/a5fd2dfdaaece0a5f6e9e6322d3b42d78291
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
+file = "config/ji-afk-cinematic/seen-worlds/a712ee3e4ca5b8e87289c9c0532b015064cad336dead8acd5a5be96c9ba99105.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
 file = "config/ji-afk-cinematic/seen-worlds/ad774bb39f9a926551ede295cfc91deb37718163383692396ae31e0c53249730.seen"
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
@@ -858,6 +866,10 @@ hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
 file = "config/ji-afk-cinematic/seen-worlds/b5164c76490245a0c5184b23d65e6caa8c417ba723675da8f6e423c5ef1f6bab.seen"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/ji-afk-cinematic/seen-worlds/b8ead31ad24fc4b06ef8b435ef7bb0ea83e5c4d398a253570c2638a1adaaae04.seen"
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
@@ -1162,7 +1174,7 @@ hash = "671ee75b5333f98d3a9b92fcfcc79c7df7a6b4c0e5cda025a7b449ab79562b2b"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "2a86482fdcce02faf0d56efb50d34cc2eb10f6d648877e8d5adaff7825da1352"
+hash = "333a2443035304ee593d732794cdfa43224c3d28c993c293ed4853c59703b9e1"
 
 [[files]]
 file = "config/rustling_leaves-client.toml"
@@ -1586,7 +1598,15 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "de0948e08894f6f3dddd4394a8d99a3823745b6a18d4e3d227ae263094c82c98"
+hash = "c5bca2f8e3b9ed80a6b7a8109f08749628417239cb5c872f29f4e5d48730eb6b"
+
+[[files]]
+file = "essential/essential-loader.properties"
+hash = "aaee92460d03cafcfed22eaf5ab218a4a77409d49d3329ed1a908989e35ca42a"
+
+[[files]]
+file = "essential/loader/stage1/modlauncher9/stage2.forge_1.17.1.properties"
+hash = "6bca364b0310deb1adcea228eb88c5a570dc3925c3fa9b6177469bce4cde4771"
 
 [[files]]
 file = "mods/accessories-neoforge-1-1-0-beta-54-1-21-1.pw.toml"
@@ -2614,7 +2634,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "30bbfbcde5589a0127d553cfeb33a0d683aefa2dbc9bc57a10b6dd089768fcf0"
+hash = "d580c80d12528a42a5642f925a01d86792b41b81dfcd1be70715fe238ac1e866"
 preserve = true
 
 [[files]]
@@ -2826,16 +2846,12 @@ file = "shaderpacks/Eclipse High normal.zip"
 hash = "475a56da7ff961a2bac4f67269e12399ebf100091e93b48474938d519388dd5f"
 
 [[files]]
-file = "shaderpacks/Eclipse High normal.zip.txt"
-hash = "b51113ade23611d52bd49ed421f739c23039b10a9cc25a2a747650043679fece"
-
-[[files]]
 file = "shaderpacks/Eclipse Optimizado.zip"
 hash = "475a56da7ff961a2bac4f67269e12399ebf100091e93b48474938d519388dd5f"
 
 [[files]]
 file = "shaderpacks/Eclipse Optimizado.zip.txt"
-hash = "1003790fbaa82c40b9ca569835399c1fb56232dc14c869964b26856637799156"
+hash = "72d04a5f9d1c97ee91ec03c5ac7fe96a0636ecd04f115fdd2a09739216b13bd2"
 
 [[files]]
 file = "shaderpacks/bliss-v2-1-2-chocapic13-shaders-edit.pw.toml"
